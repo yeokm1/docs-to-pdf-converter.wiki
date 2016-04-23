@@ -10,7 +10,7 @@ git clone https://github.com/yeokm1/docs-to-pdf-converter.git
 ```
 4) Launch Eclipse. When asked to select a workspace, just pick the permanent directory which will hold this project. The normal way I do things is that one workspace should only hold one project.
 
-5) Install the M2Eclipse plugin. You can follow the [instructions here](http://stackoverflow.com/questions/8620127/maven-in-eclipse-step-by-step-installation).
+5) Install the M2Eclipse plugin. You can follow the [instructions here](http://stackoverflow.com/a/13640110).
 
 6) Import my project into your permanent workspace. File -> Import. Select General -> Existing Projects into Workspace. Set the root directory to be where you cloned my directory too. Check the "Copy projects into workspace" option. Once the project is loaded, Eclipse should automatically download the relevant dependencies from Apache Maven. This may take a few minutes depending on your internet connection.
 
