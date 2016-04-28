@@ -1,4 +1,4 @@
-Since there have been queries on how to compile this project, I have collated my instructions on how does on go about doing this.  I've tested with Windows 10 but these instructions should work for other platforms.
+Since there have been queries on how to compile this project, I have collated my instructions on how does one go about doing this.  I've tested with Windows 10 but these instructions should work for other platforms.
 
 1) Download and install the latest Java 8 [JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) of your platform which is update 8u92 as of time of writing. The JDK includes the JRE as well so you don't need a separate download.
 
